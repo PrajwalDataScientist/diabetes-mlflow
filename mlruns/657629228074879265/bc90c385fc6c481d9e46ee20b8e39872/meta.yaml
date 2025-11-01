@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/657629228074879265/bc90c385fc6c481d9e46ee20b8e39872/artifacts
+deleted_time: 1762010910575
+end_time: 1762010859730
+entry_point_name: ''
+experiment_id: '657629228074879265'
+lifecycle_stage: deleted
+run_id: bc90c385fc6c481d9e46ee20b8e39872
+run_name: ANN_project
+run_uuid: bc90c385fc6c481d9e46ee20b8e39872
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762010853824
+status: 4
+tags: []
+user_id: Prajwal B

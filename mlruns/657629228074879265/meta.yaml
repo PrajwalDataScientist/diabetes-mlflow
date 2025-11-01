@@ -1,0 +1,6 @@
+artifact_location: mlflow-artifacts:/657629228074879265
+creation_time: 1762009840248
+experiment_id: '657629228074879265'
+last_update_time: 1762009840248
+lifecycle_stage: active
+name: ANN_model
